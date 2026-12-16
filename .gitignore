@@ -1,0 +1,44 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Jetbrains
+.idea/
+
+# Virtual environments
+.venv
+
+# Data & artifacts (keep tracked Gartner reference data and shared gold labeling files)
+data/*
+!data/external/
+data/external/*
+!data/external/gartner/
+!data/processed/
+data/processed/*
+!data/processed/gold_set.parquet
+!data/processed/gold_embeddinggemma2_scores.parquet
+!data/processed/target10_bg_stats.csv
+!data/processed/arxiv_gartner530_yearly_stats.parquet
+outputs/*
+!outputs/tables/
+outputs/tables/*
+!outputs/tables/gold_labeling_sheet.csv
+!outputs/tables/gold_labeling_sheet_*.csv
+!outputs/tables/gold_disagreements.csv
+!outputs/llm_judge/
+outputs/llm_judge/*
+!outputs/llm_judge/run_*.json
+models/
+
+# OS
+.DS_Store
+
+# Local notes & course materials
+*.local.md
+lectures/
+
+# LaTeX build artifacts
