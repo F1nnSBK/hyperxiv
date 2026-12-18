@@ -83,3 +83,7 @@ The source code and notebooks in this repository are released under the [MIT Lic
 ## Authors
 
 Darian Dieck and Finn Hertsch (DHBW Ravensburg, Natural Language Processing seminar, 2026). The accompanying seminar paper is submitted separately and is not hosted in this repository.
+
+## Presentation
+
+The slides of the final presentation (December 18, 2026, in German) are available as a PDF: [`presentation/hyperxiv.pdf`](presentation/hyperxiv.pdf).
